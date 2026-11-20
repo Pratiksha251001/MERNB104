@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIT College Fest Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <p>MIT College of Railway Engineering and Research, Barshi</p>
+            <h1>Tech & Cultural Fest 2026</h1>
+            <p>Register for competitions and cultural events.</p>
+        </header>
+        <form>
+            <div class="field"><label for="name">Full Name</label><input id="name" type="text" required></div>
+            <div class="field"><label for="email">Email</label><input id="email" type="email" required></div>
+            <div class="field"><label for="phone">Phone Number</label><input id="phone" type="tel" pattern="[0-9]{10}" required></div>
+            <div class="field">
+                <label for="course">Course</label>
+                <select id="course" required>
+                    <option value="">Select course</option>
+                    <option>Computer Science Engineering</option>
+                    <option>Information Technology</option>
+                    <option>Mechanical Engineering</option>
+                    <option>Civil Engineering</option>
+                </select>
+            </div>
+            <fieldset>
+                <legend>Choose Events</legend>
+                <label><input type="checkbox"> Coding</label>
+                <label><input type="checkbox"> Dance</label>
+                <label><input type="checkbox"> Quiz</label>
+                <label><input type="checkbox"> Art</label>
+            </fieldset>
+            <button type="submit">Register Now</button>
+        </form>
+    </main>
+</body>
+</html>

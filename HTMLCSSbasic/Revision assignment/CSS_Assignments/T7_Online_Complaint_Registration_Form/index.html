@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Complaint Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="form-card">
+        <header>
+            <p>MIT College of Railway Engineering and Research, Barshi</p>
+            <h1>Complaint Registration</h1>
+        </header>
+        <form>
+            <div class="field"><label for="name">Student Name</label><input id="name" type="text" required></div>
+            <div class="field"><label for="roll">Roll Number</label><input id="roll" type="text" required></div>
+            <div class="field"><label for="email">College Email</label><input id="email" type="email" required></div>
+            <div class="field"><label for="category">Complaint Category</label>
+                <select id="category" required>
+                    <option value="">Select category</option>
+                    <option>Classroom Furniture</option>
+                    <option>Lab Equipment or Software</option>
+                    <option>Internet or Wi-Fi</option>
+                    <option>Hostel or Canteen</option>
+                    <option>Washroom or Drinking Water</option>
+                </select>
+            </div>
+            <div class="field full"><label for="location">Campus Location</label><input id="location" type="text" placeholder="Block, room or area" required></div>
+            <div class="field full"><label for="description">Complaint Description</label><textarea id="description" rows="5" required></textarea></div>
+            <div class="field full"><label for="photo">Upload Supporting Photo or Document</label><input id="photo" type="file" accept=".jpg,.jpeg,.png,.pdf"></div>
+            <button type="submit">Submit Complaint</button>
+        </form>
+    </main>
+</body>
+</html>

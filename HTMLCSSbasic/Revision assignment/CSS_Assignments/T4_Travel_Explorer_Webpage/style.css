@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #fffaf0; color: #1e3a5f; }
+header { padding: 55px 20px; text-align: center; color: white; background: linear-gradient(135deg, #f97316, #ea580c); }
+header h1 { margin: 0 0 8px; font-size: 42px; }
+.destination-grid {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+.card { overflow: hidden; border-radius: 14px; background: white; box-shadow: 0 8px 24px rgba(180, 83, 9, 0.12); }
+.photo { height: 210px; background-size: cover; background-position: center; }
+.mumbai { background-image: url("https://images.unsplash.com/photo-1595658658481-d53d3f999875"); }
+.agra { background-image: url("https://images.unsplash.com/photo-1564507592333-c60657eea523"); }
+.jaipur { background-image: url("https://images.unsplash.com/photo-1477587458883-47145ed94245"); }
+.goa { background-image: url("https://images.unsplash.com/photo-1512343879784-a960bf40e7f2"); }
+.kerala { background-image: url("https://images.unsplash.com/photo-1602216056096-3b40cc0c9944"); }
+.kashmir { background-image: url("https://images.unsplash.com/photo-1598091383021-15ddea10925d"); }
+.card h2 { margin: 18px 18px 8px; color: #c2410c; }
+.card p { margin: 0 18px 20px; line-height: 1.6; color: #64748b; }
+@media (max-width: 800px) { .destination-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .destination-grid { grid-template-columns: 1fr; } }
