@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIT College of Railway Engineering and Research Complaint Form</title>
+</head>
+<body style="background-color:#fff7ed; color:#3f2d20; font-family:Arial, sans-serif;">
+    <h1 style="color:#c2410c;">MIT College of Railway Engineering and Research Complaint Portal</h1>
+    <p>Use this form to report a campus design, classroom, hostel or infrastructure problem.</p>
+
+    <hr>
+    <form action="#" method="post" enctype="multipart/form-data">
+        <h2>Student Information</h2>
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+        <label for="rollnumber">Roll Number:</label><br>
+        <input type="text" id="rollnumber" name="rollnumber" placeholder="Enter roll number" required><br><br>
+
+        <label for="email">College Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="student@sveri.ac.in" required><br><br>
+
+        <label for="phone">Mobile Number:</label><br>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required><br><br>
+
+        <label for="department">Department:</label><br>
+        <select id="department" name="department" required>
+            <option value="">-- Select Department --</option>
+            <option>Computer Science and Engineering</option>
+            <option>Information Technology</option>
+            <option>Mechanical Engineering</option>
+            <option>Civil Engineering</option>
+            <option>Electrical Engineering</option>
+            <option>Electronics and Telecommunication</option>
+        </select>
+
+        <hr>
+        <h2>Complaint Information</h2>
+        <label for="category">Complaint Category:</label><br>
+        <select id="category" name="category" required>
+            <option value="">-- Select Category --</option>
+            <option>Classroom Seating or Furniture</option>
+            <option>Lab Equipment or Software</option>
+            <option>Library Facility</option>
+            <option>Internet or Wi-Fi</option>
+            <option>Hostel or Canteen</option>
+            <option>Washroom or Drinking Water</option>
+            <option>Campus Signage or Accessibility</option>
+            <option>Other College Infrastructure</option>
+        </select><br><br>
+
+        <label for="location">Campus Location:</label><br>
+        <input type="text" id="location" name="location" placeholder="Block, room or area" required><br><br>
+
+        <label for="complainttitle">Complaint Title:</label><br>
+        <input type="text" id="complainttitle" name="complainttitle" placeholder="Short summary" required><br><br>
+
+        <label>Complaint Priority:</label><br>
+        <input type="radio" id="low" name="priority" value="Low" required>
+        <label for="low">Low</label><br>
+        <input type="radio" id="medium" name="priority" value="Medium">
+        <label for="medium">Medium</label><br>
+        <input type="radio" id="high" name="priority" value="High">
+        <label for="high">High</label><br>
+        <input type="radio" id="urgent" name="priority" value="Urgent">
+        <label for="urgent">Urgent</label><br><br>
+
+        <label for="description">Problem Description:</label><br>
+        <textarea id="description" name="description" rows="6" cols="50"
+                  placeholder="Describe the problem, date and impact on students"
+                  required></textarea>
+
+        <hr>
+        <h2>Supporting Evidence</h2>
+        <label for="photo">Upload Photo or Document:</label><br>
+        <input type="file" id="photo" name="photo" accept=".jpg,.jpeg,.png,.pdf"><br><br>
+
+        <label for="preferredresponse">Preferred Response:</label><br>
+        <select id="preferredresponse" name="preferredresponse" required>
+            <option value="">-- Select Response Method --</option>
+            <option>Email</option>
+            <option>Phone Call</option>
+            <option>In-Person Meeting</option>
+        </select><br><br>
+
+        <label for="resolutiondate">Preferred Date for Resolution:</label><br>
+        <input type="date" id="resolutiondate" name="resolutiondate"><br><br>
+
+        <input type="checkbox" id="declaration" name="declaration" required>
+        <label for="declaration">I confirm that the information provided is accurate.</label>
+
+        <hr>
+        <input type="submit" value="Submit Complaint">
+        <input type="reset" value="Clear Form">
+    </form>
+
+    <hr>
+    <h2>College Support Contact</h2>
+    <p>Email: <a href="mailto:complaints@sveri.ac.in">complaints@sveri.ac.in</a></p>
+    <p>College Office Phone: 9876543210</p>
+
+    <footer>
+        <p>Thank you for helping improve MIT College of Railway Engineering and Research facilities.</p>
+        <p>Copyright &copy; 2026 MIT College of Railway Engineering and Research, Barshi</p>
+    </footer>
+</body>
+</html>

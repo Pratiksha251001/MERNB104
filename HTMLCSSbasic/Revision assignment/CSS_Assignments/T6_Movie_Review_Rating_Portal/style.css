@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #111827; color: #f9fafb; }
+header { padding: 45px 20px; text-align: center; background: #1f2937; border-bottom: 3px solid #f59e0b; }
+header h1 { margin: 0 0 8px; color: #fbbf24; }
+.movie-grid {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+article { overflow: hidden; border-radius: 12px; background: #1f2937; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28); }
+.poster { height: 340px; background-size: cover; background-position: center; }
+.kalki { background-image: url("https://upload.wikimedia.org/wikipedia/en/9/91/Kalki_2898_AD.jpg"); }
+.stree { background-image: url("https://upload.wikimedia.org/wikipedia/en/2/2e/Stree_2_poster.jpg"); }
+.pushpa { background-image: url("https://upload.wikimedia.org/wikipedia/en/7/73/Pushpa_2_Telugu.jpg"); }
+.lapataa { background-image: url("https://upload.wikimedia.org/wikipedia/en/5/55/Laapataa_Ladies_poster.jpg"); }
+.movie-info { padding: 18px; }
+.movie-info h2 { margin: 0 0 8px; font-size: 20px; }
+.movie-info p { color: #d1d5db; }
+.movie-info strong { display: inline-block; padding: 7px 10px; border-radius: 20px; background: #f59e0b; color: #1f2937; }
+@media (max-width: 900px) { .movie-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 500px) { .movie-grid { grid-template-columns: 1fr; } }
