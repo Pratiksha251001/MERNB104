@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Pattern Assignment</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f3f4f6;
+            color: #1f2937;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 24px 16px;
+            background: #172554;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.5rem, 4vw, 2.25rem);
+        }
+
+        main {
+            width: min(800px, calc(100% - 32px));
+            margin: 32px auto;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        input {
+            width: 100%;
+            min-height: 44px;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font: inherit;
+        }
+
+        input:focus {
+            border-color: #2563eb;
+            outline: 2px solid #bfdbfe;
+        }
+
+        .help-text {
+            margin: 8px 0 0;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        button {
+            min-height: 44px;
+            padding: 10px 12px;
+            border: 0;
+            border-radius: 6px;
+            background: #2563eb;
+            color: #ffffff;
+            cursor: pointer;
+            font: inherit;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        button:focus-visible {
+            outline: 3px solid #93c5fd;
+            outline-offset: 2px;
+        }
+
+        #result {
+            min-height: 100px;
+            margin: 0;
+            padding: 16px;
+            border-radius: 8px;
+            background: #e5e7eb;
+            line-height: 1.5;
+            overflow: auto;
+            white-space: pre;
+        }
+
+        @media (max-width: 600px) {
+            .button-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 380px) {
+            .button-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>JavaScript Pattern Assignment</h1>
+    </header>
+
+    <main>
+        <label for="size">Pattern size (1–20):</label>
+        <input id="size" type="number" min="1" max="20" value="5">
+        <p class="help-text">Choose a size, then select a pattern to display it.</p>
+
+        <div class="button-grid">
+            <button type="button" onclick="printSquare()">Square of Stars</button>
+            <button type="button" onclick="printRightAngle()">Right-Angle Triangle</button>
+            <button type="button" onclick="printInvertedTriangle()">Inverted Triangle</button>
+            <button type="button" onclick="printPyramid()">Pyramid</button>
+            <button type="button" onclick="printDiamond()">Diamond</button>
+            <button type="button" onclick="printNumberPyramid()">Number Pyramid</button>
+            <button type="button" onclick="printPascalsTriangle()">Pascal's Triangle</button>
+            <button type="button" onclick="printHollowSquare()">Hollow Square</button>
+            <button type="button" onclick="printHourglass()">Hourglass</button>
+            <button type="button" onclick="printZigZag()">Zig-Zag</button>
+        </div>
+
+        <pre id="result" aria-live="polite">Your pattern will appear here.</pre>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
